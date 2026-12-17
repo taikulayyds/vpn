@@ -11,4 +11,4 @@
 #!date = 2026-11-02 21:00
 
 [Script]
-generic then script("https://loon.103516.xyz/Script/IPPure/IPPure.js") with tag="IPPure", img_url="leaf", timeout=10
+generic then script("https://raw.githubusercontent.com/taikulayyds/vpn/refs/heads/mina/Loon/IPPure.js") with tag="IPPure", img_url="leaf", timeout=10
